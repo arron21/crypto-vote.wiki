@@ -1,4 +1,3 @@
-# TODOs:
 I figure we can strike out ones we've come to an agreement on and/or completed and add new ones to the top of the page. Or separate things out accordingly.
 
 ### Create consistent language to make crypto-vote specific to our needs. 
