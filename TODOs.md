@@ -3,11 +3,11 @@ I figure we can strike out ones we've come to an agreement on and/or completed a
 ### Create consistent language to make crypto-vote specific to our needs. 
 Proposing some below:
 
-- Transaction -> Vote
+- ✅ Transaction -> Vote
     - Item -> Candidates / Rankings (unsure on this one) (separate object that will have its contents determined later)
-    - Payer -> PreviousVoter
-    - Payee -> CurrentVoter
-- Wallet -> Ballot
+    - ✅ Payer -> PreviousVoter
+    - ✅ Payee -> CurrentVoter
+- ✅ Wallet -> Ballot
 - Block -> Block
 - Chain -> Chain
 
